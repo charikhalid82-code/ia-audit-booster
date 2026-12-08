@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>IA AUDIT BOOSTER - Formations IA pour l'Audit, la Qualité, la Compta & le Management | CHARI KHALID - Rabat</title>
+<meta name="description" content="Formations IA pratiques pour Auditeurs, Qualiticiens, DAF, Comptables et Managers. Par CHARI KHALID, Auditeur & Qualiticien avec 20 ans d'expérience. Basé à Rabat.">
+<style>
+*{box-sizing:border-box}
+body{font-family:Arial,sans-serif;margin:0;background:#0A2540;color:#fff}
+/* --- ZELIGE MAROCAIN --- */
+.zellige{
+background-color:#0A2540;
+background-image:
+url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='120' height='120' viewBox='0 0 120 120'><rect width='120' height='120' fill='%230A2540'/><g fill='none' stroke='%23E8C468' stroke-width='1' opacity='0.35'><polygon points='60,5 95,30 95,70 60,95 25,70 25,30'/><polygon points='60,25 78,38 78,62 60,75 42,62 42,38'/><circle cx='60' cy='50' r='8'/><path d='M0,0 L120,120 M120,0 L0,120'/><rect x='10' y='10' width='20' height='20' transform='rotate(45 20 20)'/><rect x='90' y='90' width='20' height='20' transform='rotate(45 100 100)'/></g><g fill='%230E7A5A' opacity='0.18'><polygon points='0,60 30,30 60,60 30,90'/><polygon points='60,60 90,30 120,60 90,90'/></g></svg>");
+background-size:120px 120px;
+}
+.zellige-light{
+background-color:#FFF9E6;
+background-image:
+url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='100' height='100' viewBox='0 0 100 100'><rect width='100' height='100' fill='%23FFF9E6'/><g fill='none' stroke='%23E8C468' stroke-width='1.2' opacity='0.5'><polygon points='50,5 80,25 80,65 50,85 20,65 20,25'/><circle cx='50' cy='45' r='7'/><path d='M0,0 L100,100 M100,0 L0,100'/></g></svg>");
+background-size:100px 100px;
+}
+header{background-color:#0A2540;padding:20px;text-align:center;position:relative;overflow:hidden}
+header::after{content:"";position:absolute;bottom:0;left:0;right:0;height:8px;background:linear-gradient(90deg,#0E7A5A 0%,#E8C468 25%,#C1272D 50%,#E8C468 75%,#0E7A5A 100%)}
+.gold{color:#E8C468}
+.btn{background:#E8C468;color:#0A2540;padding:13px 26px;border-radius:30px;text-decoration:none;font-weight:bold;display:inline-block;margin:8px;border:none;cursor:pointer}
+.btn-outline{background:transparent;color:#E8C468;border:2px solid #E8C468}
+.btn-small{padding:8px 14px;font-size:13px;border-radius:20px}
+.btn-danger{background:#e74c3c;color:#fff}
+.btn-edit{background:#2ecc71;color:#fff}
+.section{background:#fff;color:#0A2540;padding:40px 20px;text-align:center}
+.card{background:#F5F5F5;padding:22px;border-radius:15px;margin:15px auto;max-width:700px;text-align:left;position:relative;border:2px solid transparent}
+.card.featured{border-color:#E8C468;background:#FFFBEB}
+.badge{display:inline-block;background:#E8C468;color:#0A2540;padding:5px 12px;border-radius:20px;font-size:12px;font-weight:bold;margin-bottom:10px}
+.price{border:2px solid #E8C468;border-radius:15px;padding:20px;margin:10px;display:inline-block;width:280px;vertical-align:top;background:#fff;color:#0A2540}
+footer{background:#081A2E;padding:20px;text-align:center;font-size:13px}
+input,textarea,select{width:100%;padding:12px;margin:8px 0;border-radius:8px;border:1px solid #ccc;font-family:inherit}
+label{font-weight:bold;font-size:13px;text-align:left;display:block;margin-top:10px;color:#0A2540}
+.admin-top{position:absolute;top:12px;right:12px;z-index:5}
+.admin-top button{background:rgba(255,255,255,.15);color:#fff;border:1px solid rgba(255,255,255,.3);padding:8px 12px;border-radius:20px;cursor:pointer;font-size:12px}
+.modal{display:none;position:fixed;inset:0;background:rgba(0,0,0,.7);z-index:999;overflow:auto}
+.modal-content{background:#fff;color:#0A2540;max-width:750px;margin:30px auto;padding:25px;border-radius:15px}
+.modal-content h3{margin-top:0}
+.program-row{background:#F5F5F5;padding:12px;border-radius:10px;margin:10px 0;display:flex;justify-content:space-between;align-items:center;gap:10px}
+.program-row b{font-size:14px}
+.close{float:right;font-size:24px;cursor:pointer}
+.hidden{display:none}
+.tabs{display:flex;gap:10px;margin-bottom:15px;flex-wrap:wrap}
+.tabs button{padding:10px 16px;border-radius:20px;border:1px solid #0A2540;background:#fff;cursor:pointer}
+.tabs button.active{background:#0A2540;color:#fff}
+.info-box{background:#FFF3CD;padding:12px;border-radius:10px;font-size:13px;color:#333;text-align:left}
+/* PHOTO FORMATEUR */
+.trainer-photo{width:150px;height:150px;object-fit:cover;border-radius:50%;border:4px solid #E8C468;box-shadow:0 4px 20px rgba(0,0,0,.4);margin:10px auto;display:block;background:#fff}
+.trainer-photo-placeholder{width:150px;height:150px;border-radius:50%;border:4px dashed #E8C468;display:flex;align-items:center;justify-content:center;margin:10px auto;font-size:50px;background:rgba(255,255,255,.1)}
+.photo-preview{width:120px;height:120px;object-fit:cover;border-radius:50%;border:3px solid #E8C468;display:block;margin:10px 0}
+.logo-top{width:56px;height:56px;border-radius:50%;object-fit:cover;border:2px solid #E8C468;vertical-align:middle;margin-right:8px;background:#fff}
+</style>
+</head>
+<body>
+
+<header class="zellige">
+<div class="admin-top"><button onclick="openAdmin()">⚙️ Gérer mes programmes</button></div>
+<div style="margin-top:10px">
+<img id="site-logo" src="" alt="" class="logo-top hidden" />
+<h1 style="display:inline-block;margin:0">IA AUDIT <span class="gold">BOOSTER</span></h1>
+</div>
+<p id="site-subtitle">L'IA pour l'Audit, le Contrôle Interne & la Qualité</p>
+<h2 id="site-headline">Auditez plus vite, sans perdre en rigueur.</h2>
+<p id="site-subheadline">Formations 100% pratiques - Par CHARI KHALID, Auditeur & Qualiticien avec 20 ans d'expérience - Rabat</p>
+<a class="btn" href="#inscription">Je m'inscris - Recevoir le Programme</a>
+<a class="btn btn-outline" href="#programmes">Voir les 6 Programmes</a>
+<p style="font-size:12px;opacity:.8;margin-top:15px">✦ Rabat • Maroc • Zellige • Excellence ✦</p>
+</header>
+
+<div class="section zellige-light" id="programmes">
+<h2>Nos 6 Programmes</h2>
+<p id="programmes-intro">Choisissez la formation qui correspond à votre besoin. Toutes nos formations sont 100% pratiques sur vos dossiers réels.</p>
+<div id="programs-list"></div>
+<p><b>+ KIT OFFERT : 70 Prompts Audit & Qualité + Modèles de rapports + Checklists ISO</b></p>
+</div>
+
+<div class="section zellige" style="color:#fff">
+<h2 class="gold">Votre Formateur</h2>
+<!-- PHOTO FORMATEUR - S'AFFICHE ICI -->
+<img id="trainer-photo" src="" alt="CHARI KHALID" class="trainer-photo hidden" />
+<div id="trainer-photo-placeholder" class="trainer-photo-placeholder">👨‍💼</div>
+<p><b id="trainer-name">CHARI KHALID</b><br><span id="trainer-role">Auditeur Interne & Qualiticien - 20 ans d'expérience</span><br><br><i>"L'IA propose, l'auditeur décide."</i></p>
+<p>Je ne suis pas un informaticien qui parle d'audit.<br>Je suis un auditeur qui maîtrise l'IA.</p>
+<p style="font-size:14px;color:#E8C468">📍 Rabat - Interventions dans tout le Maroc + Visio<br>📱 +212 661 09 29 18<br>✉️ charikhalid82@gmail.com</p>
+</div>
+
+<div class="section" id="tarifs">
+<h2>Tarifs</h2>
+<div id="pricing-list"></div>
+<p>Places limitées à 8 personnes par session pour un accompagnement d'expert.</p>
+</div>
+
+<div class="section zellige-light" id="inscription">
+<h2>Recevoir le Programme Complet</h2>
+<p>Commentez "PROGRAMME" ou remplissez ce formulaire :</p>
+<form onsubmit="sendWhatsApp(event)">
+<input id="f-name" type="text" placeholder="Votre Nom" required>
+<input id="f-role" type="text" placeholder="Votre Fonction (Auditeur / Qualité / DAF / Comptable / Manager)" required>
+<input id="f-company" type="text" placeholder="Votre Entreprise">
+<input id="f-whatsapp" type="text" placeholder="Votre WhatsApp">
+<select id="f-program"><option value="">Programme qui vous intéresse</option></select>
+<textarea id="f-msg" placeholder="Votre besoin : Audit ? Qualité ? Compta ? Management ?"></textarea>
+<button class="btn" type="submit">Envoyer sur WhatsApp</button>
+</form>
+<p id="contact-line">WhatsApp : +212 661 09 29 18 - Email : charikhalid82@gmail.com</p>
+</div>
+
+<footer>© 2026 IA AUDIT BOOSTER - CHARI KHALID - Tous droits réservés<br>Basé à Rabat - Interventions dans tout le Maroc + Visio<br>Confidentialité totale sur vos dossiers.<br>Contact : +212 661 09 29 18 | charikhalid82@gmail.com</footer>
+
+<div id="adminModal" class="modal">
+<div class="modal-content">
+<span class="close" onclick="closeAdmin()">&times;</span>
+<h3>⚙️ Espace Admin - Gérer mes programmes</h3>
+<div id="loginBox">
+<p>Entrez votre mot de passe pour modifier le site :</p>
+<input type="password" id="admin-pass" placeholder="Mot de passe (par défaut : admin123)">
+<button class="btn" onclick="checkPass()">Débloquer</button>
+<p style="font-size:12px;color:#777">Astuce : Changez le mot de passe dans le code, ligne <i>ADMIN_PASSWORD</i></p>
+</div>
+
+<div id="adminPanel" class="hidden">
+<div class="tabs">
+<button id="tab-list" class="active" onclick="showTab('list')">Mes programmes (6)</button>
+<button id="tab-add" onclick="showTab('add')">+ Ajouter / Modifier</button>
+<button id="tab-settings" onclick="showTab('settings')">Paramètres du site</button>
+</div>
+
+<div id="tabList">
+<div id="admin-list"></div>
+<button class="btn btn-small" onclick="resetPrograms()">↩️ Réinitialiser les 6 programmes par défaut</button>
+</div>
+
+<div id="tabAdd" class="hidden">
+<div class="info-box">💡 <b>Pour modifier :</b> cliquez sur "Modifier" dans la liste. Le formulaire se remplit tout seul. Pour ajouter : laissez "Nouveau programme" et remplissez.</div>
+<input type="hidden" id="edit-id">
+<label>Titre du programme *</label><input id="p-title" placeholder="Ex: IA AUDIT BOOSTER">
+<label>Sous-titre / Accroche</label><input id="p-subtitle" placeholder="Ex: 2 Jours - L'IA pour l'Audit">
+<label>Badge (ex: BEST-SELLER, NOUVEAU, 2 JOURS)</label><input id="p-badge" placeholder="Ex: BEST-SELLER">
+<label>Durée</label><input id="p-duration" placeholder="Ex: 2 jours (14h)">
+<label>Prix Inter-entreprises (par personne)</label><input id="p-price-inter" placeholder="Ex: 2 900 MAD HT">
+<label>Prix Intra-entreprise</label><input id="p-price-intra" placeholder="Ex: 19 000 MAD HT">
+<label>Contenu / Programme détaillé (une ligne = un point, commencez par ✅)</label>
+<textarea id="p-content" rows="7" placeholder="✅ Préparer une mission en 30 min&#10;✅ Analyser 1000 lignes..."></textarea>
+<label>Public cible</label><input id="p-audience" placeholder="Ex: Auditeurs, Qualiticiens, DAF">
+<label>Programme mis en avant ?</label>
+<select id="p-featured"><option value="0">Non</option><option value="1">Oui - Mettre en avant</option></select>
+<label>Programme actif (visible sur le site) ?</label>
+<select id="p-active"><option value="1">Oui - Visible</option><option value="0">Non - Masqué / Brouillon</option></select>
+<button class="btn" onclick="saveProgram()">💾 Enregistrer le programme</button>
+<button class="btn btn-small" onclick="clearForm()">Effacer le formulaire</button>
+</div>
+
+<div id="tabSettings" class="hidden">
+<label>Titre principal du site</label><input id="s-headline">
+<label>Sous-titre</label><input id="s-subtitle">
+<label>Description</label><input id="s-subheadline">
+<label>Nom du formateur</label><input id="s-trainer-name">
+<label>Rôle du formateur</label><input id="s-trainer-role">
+<label>Numéro WhatsApp (format 2126... sans +)</label><input id="s-whatsapp" placeholder="212661092918">
+<label>Email</label><input id="s-email">
+<label>Texte d'intro des programmes</label><textarea id="s-intro"></textarea>
+
+<!-- NOUVEAU : PHOTO -->
+<label style="background:#E8C468;padding:10px;border-radius:8px;color:#0A2540">📸 Photo du formateur (affichée en rond sur le site)</label>
+<div class="info-box">Choisissez une photo de vous (portrait, fond clair). Elle s'affichera en grand dans la section "Votre Formateur" et en petit en haut du site. Format conseillé : JPG, moins de 2 Mo.</div>
+<img id="photo-preview" src="" class="photo-preview hidden" />
+<input type="file" id="s-photo" accept="image/*" onchange="handlePhotoUpload(event)" style="border:2px dashed #E8C468;background:#FFFBEB">
+<button class="btn btn-small btn-danger" onclick="removePhoto()">🗑️ Supprimer la photo</button>
+
+<label>🖼️ Logo du site (optionnel - en haut à gauche)</label>
+<input type="file" id="s-logo" accept="image/*" onchange="handleLogoUpload(event)">
+<img id="logo-preview" src="" class="photo-preview hidden" />
+<button class="btn btn-small btn-danger" onclick="removeLogo()">🗑️ Supprimer le logo</button>
+
+<button class="btn" onclick="saveSettings()">💾 Enregistrer les paramètres + Photo</button>
+<div class="info-box" style="margin-top:15px">Les modifications sont enregistrées sur ce navigateur (localStorage). Elles restent même après fermeture. Pour les voir sur un autre téléphone, exportez : <br><button class="btn btn-small" onclick="exportData()">📤 Exporter mes données</button> <button class="btn btn-small" onclick="importData()">📥 Importer</button></div>
+<textarea id="import-export" rows="4" placeholder="Collez ici vos données exportées pour importer..."></textarea>
+</div>
+
+</div>
+</div>
+</div>
+
+<script>
+const ADMIN_PASSWORD = "admin123";
+const WHATSAPP_DEFAULT = "212661092918";
+
+let DEFAULT_PROGRAMS = [
+{id:"audit-booster",title:"IA AUDIT BOOSTER",subtitle:"L'IA pour l'Audit, le Contrôle Interne & la Qualité",badge:"BEST-SELLER - 2 JOURS",duration:"2 jours (14h)",priceInter:"2 900 MAD HT / pers",priceIntra:"19 000 MAD HT / groupe (8 pers)",audience:"Auditeurs internes, Contrôleurs, Qualiticiens, DAF",featured:1,active:1,content:"✅ JOUR 1 : Préparer une mission en 30 min\n✅ Analyser 1000 lignes comptables & détecter les anomalies\n✅ Rédiger un rapport d'audit 2x plus vite\n✅ Tester le contrôle interne avec l'IA\n✅ JOUR 2 : Réécrire une procédure ISO 9001 en 1 page\n✅ Préparer l'audit ISO sans stress\n✅ Piloter la qualité avec tableau de bord\n✅ Créer son Assistant GPT Qualiticien\n✅ Projet final sur votre processus réel"},
+{id:"ia-qualite",title:"IA QUALITÉ EXPRESS",subtitle:"L'IA pour les Responsables Qualité & ISO 9001",badge:"NOUVEAU - 1 JOUR",duration:"1 jour (7h)",priceInter:"1 500 MAD HT / pers",priceIntra:"9 500 MAD HT / groupe",audience:"Responsables Qualité, Pilotes de processus, Managers",featured:0,active:1,content:"✅ Simplifier toutes vos procédures ISO 9001\n✅ Générer vos checklists d'audit interne\n✅ Analyser les non-conformités (5 Pourquoi, Ishikawa)\n✅ Suivi automatique des plans d'action"},
+{id:"ia-controle-gestion",title:"IA CONTRÔLE DE GESTION",subtitle:"L'IA pour le Reporting & l'Analyse Financière",badge:"2 JOURS - SUR MESURE",duration:"2 jours (14h)",priceInter:"2 900 MAD HT / pers",priceIntra:"19 000 MAD HT / groupe",audience:"Contrôleurs de gestion, DAF, Comptables",featured:0,active:1,content:"✅ Automatiser le reporting mensuel\n✅ Analyser les écarts budgétaires avec l'IA\n✅ Créer des tableaux de bord dynamiques\n✅ Prévisions et simulations"},
+{id:"ia-daf",title:"IA DAF BOOSTER",subtitle:"L'IA pour les Directeurs Administratifs & Financiers",badge:"NOUVEAU - 1 JOUR",duration:"1 jour (7h)",priceInter:"1 900 MAD HT / pers",priceIntra:"12 000 MAD HT / groupe",audience:"DAF, RAF, Chefs comptables, Directeurs Généraux",featured:0,active:1,content:"✅ Analyser les écarts budgétaires en 10 min au lieu de 2 jours\n✅ Automatiser le reporting mensuel : Bilan, Compte de résultat, Trésorerie\n✅ Détecter les fraudes et les erreurs dans les comptes\n✅ Préparer la réunion du Conseil avec une synthèse IA en 1 page\n✅ Simuler 3 scénarios budgétaires : Optimiste / Réaliste / Pessimiste\n✅ Créer son tableau de bord DAF avec KPIs automatiques\n✅ Projet final : Votre reporting du mois dernier refait avec l'IA"},
+{id:"ia-comptable",title:"IA COMPTABLE BOOSTER",subtitle:"L'IA pour les Comptables & Aides-Comptables - Gagnez 10h par semaine",badge:"BEST-SELLER - 1 JOUR",duration:"1 jour (7h)",priceInter:"1 500 MAD HT / pers",priceIntra:"9 500 MAD HT / groupe",audience:"Comptables, Aides-comptables, Cabinets comptables",featured:0,active:1,content:"✅ Saisie comptable assistée : Transformer une facture PDF en écriture\n✅ Lettrage automatique et rapprochement bancaire en 5 min\n✅ Révision comptable : Détecter les erreurs avant le bilan\n✅ Déclarations fiscales : Préparer TVA, IS, CNSS sans stress\n✅ Clôture mensuelle en 1 jour au lieu d'1 semaine\n✅ Rédiger les mails clients et les relances impayés avec l'IA\n✅ Projet final : Clôture du mois en direct avec l'IA"},
+{id:"ia-manager",title:"IA MANAGER BOOSTER",subtitle:"L'IA pour les Managers & Chefs de Service - Décider plus vite",badge:"1 JOUR - POUR MANAGERS",duration:"1 jour (7h)",priceInter:"1 500 MAD HT / pers",priceIntra:"9 500 MAD HT / groupe",audience:"Managers, Chefs de service, Chefs d'équipe, Entrepreneurs",featured:0,active:1,content:"✅ Préparer une réunion en 5 min : Ordre du jour + Compte-rendu auto\n✅ Rédiger un mail difficile, un recadrage, une évaluation en 2 min\n✅ Créer un planning, un tableau de suivi et un plan d'action\n✅ Prendre une décision : Analyser Pour / Contre avec l'IA\n✅ Gérer son équipe : Fiches de poste, objectifs SMART, entretiens annuels\n✅ Faire un PowerPoint de présentation en 15 min\n✅ Projet final : Votre prochaine réunion préparée avec l'IA"}
+];
+
+let DEFAULT_SETTINGS = {headline:"Auditez plus vite, sans perdre en rigueur.",subtitle:"L'IA pour l'Audit, le Contrôle Interne & la Qualité",subheadline:"Formations 100% pratiques - Par CHARI KHALID, Auditeur & Qualiticien avec 20 ans d'expérience - Rabat",trainerName:"CHARI KHALID",trainerRole:"Auditeur Interne & Qualiticien - 20 ans d'expérience",whatsapp:"212661092918",email:"charikhalid82@gmail.com",intro:"Choisissez la formation qui correspond à votre besoin. Toutes nos formations sont 100% pratiques sur vos dossiers réels.",photo:"",logo:""};
+let tempPhoto = "";
+let tempLogo = "";
+
+function getPrograms(){try{let d=localStorage.getItem("ia_programs"); if(d) return JSON.parse(d);}catch(e){} return JSON.parse(JSON.stringify(DEFAULT_PROGRAMS));}
+function getSettings(){try{let d=localStorage.getItem("ia_settings"); if(d) return {...DEFAULT_SETTINGS,...JSON.parse(d)};}catch(e){} return {...DEFAULT_SETTINGS};}
+function saveProgramsToLS(list){localStorage.setItem("ia_programs",JSON.stringify(list));}
+function saveSettingsToLS(s){localStorage.setItem("ia_settings",JSON.stringify(s));}
+
+function renderSite(){
+let programs=getPrograms().filter(p=>p.active==1);
+let settings=getSettings();
+document.getElementById("site-headline").textContent=settings.headline;
+document.getElementById("site-subtitle").textContent=settings.subtitle;
+document.getElementById("site-subheadline").textContent=settings.subheadline;
+document.getElementById("trainer-name").textContent=settings.trainerName;
+document.getElementById("trainer-role").textContent=settings.trainerRole;
+document.getElementById("programmes-intro").textContent=settings.intro;
+document.getElementById("contact-line").textContent=`WhatsApp : +212 661 09 29 18 - Email : ${settings.email}`;
+let photoEl=document.getElementById("trainer-photo");
+let placeholder=document.getElementById("trainer-photo-placeholder");
+if(settings.photo){photoEl.src=settings.photo;photoEl.classList.remove("hidden");placeholder.classList.add("hidden");}else{photoEl.classList.add("hidden");placeholder.classList.remove("hidden");}
+let logoEl=document.getElementById("site-logo");
+if(settings.logo){logoEl.src=settings.logo;logoEl.classList.remove("hidden");}else{logoEl.classList.add("hidden");}
+let list=document.getElementById("programs-list");
+list.innerHTML=programs.length?programs.map(p=>`
+<div class="card ${p.featured?'featured':''}">
+<span class="badge">${p.badge||p.duration}</span>
+<h3 style="margin:5px 0">${p.title}</h3>
+<p style="margin:0;color:#555">${p.subtitle}</p>
+<p style="font-size:13px;color:#888">🕐 ${p.duration} | 👥 ${p.audience}</p>
+<div style="white-space:pre-line;font-size:14px;line-height:1.7">${p.content}</div>
+<p style="margin-top:15px"><b>Inter :</b> ${p.priceInter} &nbsp;|&nbsp; <b>Intra :</b> ${p.priceIntra}</p>
+<a class="btn btn-small" href="#inscription" onclick="selectProgram('${p.title}')">Je choisis ce programme →</a>
+</div>`).join(""):`<p>Aucun programme actif pour le moment.</p>`;
+let pricing=document.getElementById("pricing-list");
+pricing.innerHTML=programs.map(p=>`<div class="price"><h3>${p.title}</h3><p style="font-size:13px">${p.duration}</p><h2 style="font-size:18px">${p.priceInter}</h2><p>Par personne - Inter-entreprises</p><p><b>${p.priceIntra}</b><br>Intra-entreprise</p></div>`).join("");
+let sel=document.getElementById("f-program");
+sel.innerHTML=`<option value="">Programme qui vous intéresse</option>`+programs.map(p=>`<option value="${p.title}">${p.title} - ${p.duration}</option>`).join("");
+renderAdminList();
+}
+
+function selectProgram(title){document.getElementById("f-program").value=title; document.getElementById("inscription").scrollIntoView({behavior:"smooth"});}
+function sendWhatsApp(e){e.preventDefault();let s=getSettings();let msg=`Bonjour CHARI KHALID, je suis ${document.getElementById("f-name").value} (${document.getElementById("f-role").value}) de ${document.getElementById("f-company").value}. Je suis intéressé par : ${document.getElementById("f-program").value}. Mon WhatsApp : ${document.getElementById("f-whatsapp").value}. Mon besoin : ${document.getElementById("f-msg").value}`;window.open(`https://wa.me/${s.whatsapp}?text=${encodeURIComponent(msg)}`,"_blank");}
+
+function openAdmin(){document.getElementById("adminModal").style.display="block";let logged=sessionStorage.getItem("ia_admin")==="1";document.getElementById("loginBox").classList.toggle("hidden",logged);document.getElementById("adminPanel").classList.toggle("hidden",!logged);if(logged) loadSettingsForm();}
+function closeAdmin(){document.getElementById("adminModal").style.display="none";}
+function checkPass(){if(document.getElementById("admin-pass").value===ADMIN_PASSWORD){sessionStorage.setItem("ia_admin","1");openAdmin();alert("✅ Bienvenue CHARI KHALID !");}else alert("❌ Mot de passe incorrect");}
+function showTab(t){["list","add","settings"].forEach(k=>{document.getElementById("tab"+k.charAt(0).toUpperCase()+k.slice(1)).classList.toggle("hidden",k!==t);document.getElementById("tab-"+k).classList.toggle("active",k===t);});if(t==="settings") loadSettingsForm();}
+function renderAdminList(){
+let programs=getPrograms();
+document.getElementById("admin-list").innerHTML=programs.map(p=>`<div class="program-row"><div><b>${p.title}</b><br><span style="font-size:12px">${p.duration} - ${p.active==1?"✅ Visible":"🙈 Masqué"} ${p.featured?"⭐ À la une":""}</span></div><div><button class="btn btn-edit btn-small" onclick="editProgram('${p.id}')">Modifier</button> <button class="btn btn-small" onclick="toggleActive('${p.id}')">${p.active==1?"Masquer":"Afficher"}</button> <button class="btn btn-danger btn-small" onclick="deleteProgram('${p.id}')">Supprimer</button></div></div>`).join("")||"<p>Aucun programme. Ajoutez-en un.</p>";
+}
+function clearForm(){document.getElementById("edit-id").value="";["p-title","p-subtitle","p-badge","p-duration","p-price-inter","p-price-intra","p-content","p-audience"].forEach(id=>document.getElementById(id).value="");document.getElementById("p-featured").value="0";document.getElementById("p-active").value="1";}
+function editProgram(id){let p=getPrograms().find(x=>x.id===id);if(!p)return;document.getElementById("edit-id").value=p.id;document.getElementById("p-title").value=p.title;document.getElementById("p-subtitle").value=p.subtitle;document.getElementById("p-badge").value=p.badge;document.getElementById("p-duration").value=p.duration;document.getElementById("p-price-inter").value=p.priceInter;document.getElementById("p-price-intra").value=p.priceIntra;document.getElementById("p-content").value=p.content;document.getElementById("p-audience").value=p.audience;document.getElementById("p-featured").value=p.featured;document.getElementById("p-active").value=p.active;showTab("add");window.scrollTo(0,0);}
+function saveProgram(){
+let title=document.getElementById("p-title").value.trim();if(!title){alert("Le titre est obligatoire");return;}
+let list=getPrograms();let id=document.getElementById("edit-id").value||"prog-"+Date.now();
+let data={id,title,subtitle:document.getElementById("p-subtitle").value,badge:document.getElementById("p-badge").value,duration:document.getElementById("p-duration").value,priceInter:document.getElementById("p-price-inter").value,priceIntra:document.getElementById("p-price-intra").value,content:document.getElementById("p-content").value,audience:document.getElementById("p-audience").value,featured:parseInt(document.getElementById("p-featured").value),active:parseInt(document.getElementById("p-active").value)};
+let idx=list.findIndex(x=>x.id===id);if(idx>=0)list[idx]=data;else list.push(data);
+saveProgramsToLS(list);renderSite();clearForm();showTab("list");alert("✅ Programme enregistré ! Il est déjà visible sur le site.");
+}
+function deleteProgram(id){if(!confirm("Supprimer ce programme ?"))return;let list=getPrograms().filter(x=>x.id!==id);saveProgramsToLS(list);renderSite();}
+function toggleActive(id){let list=getPrograms();let p=list.find(x=>x.id===id);p.active=p.active==1?0:1;saveProgramsToLS(list);renderSite();}
+function resetPrograms(){if(!confirm("Réinitialiser les 6 programmes par défaut ?"))return;localStorage.removeItem("ia_programs");renderSite();}
+
+// --- GESTION PHOTO ---
+function handlePhotoUpload(event){
+let file=event.target.files[0];if(!file)return;
+if(file.size>3000000){alert("Photo trop grande, choisissez une photo de moins de 3 Mo");return;}
+let reader=new FileReader();
+reader.onload=function(e){
+let img=new Image();
+img.onload=function(){
+let canvas=document.createElement("canvas");
+let max=500;let w=img.width,h=img.height;
+if(w>h){if(w>max){h=h*max/w;w=max;}}else{if(h>max){w=w*max/h;h=max;}}
+canvas.width=w;canvas.height=h;
+canvas.getContext("2d").drawImage(img,0,0,w,h);
+tempPhoto=canvas.toDataURL("image/jpeg",0.85);
+let prev=document.getElementById("photo-preview");prev.src=tempPhoto;prev.classList.remove("hidden");
+alert("✅ Photo chargée ! Cliquez sur 'Enregistrer les paramètres + Photo' pour l'afficher sur le site.");
+};
+img.src=e.target.result;
+};
+reader.readAsDataURL(file);
+}
+function removePhoto(){tempPhoto="__REMOVE__";document.getElementById("photo-preview").classList.add("hidden");document.getElementById("s-photo").value="";alert("Cliquez sur Enregistrer pour supprimer la photo.");}
+function handleLogoUpload(event){
+let file=event.target.files[0];if(!file)return;
+let reader=new FileReader();
+reader.onload=function(e){tempLogo=e.target.result;let prev=document.getElementById("logo-preview");prev.src=tempLogo;prev.classList.remove("hidden");alert("✅ Logo chargé ! Cliquez sur Enregistrer.");};
+reader.readAsDataURL(file);
+}
+function removeLogo(){tempLogo="__REMOVE__";document.getElementById("logo-preview").classList.add("hidden");document.getElementById("s-logo").value="";}
+
+function loadSettingsForm(){let s=getSettings();document.getElementById("s-headline").value=s.headline;document.getElementById("s-subtitle").value=s.subtitle;document.getElementById("s-subheadline").value=s.subheadline;document.getElementById("s-trainer-name").value=s.trainerName;document.getElementById("s-trainer-role").value=s.trainerRole;document.getElementById("s-whatsapp").value=s.whatsapp;document.getElementById("s-email").value=s.email;document.getElementById("s-intro").value=s.intro;tempPhoto="";tempLogo="";let prev=document.getElementById("photo-preview");if(s.photo){prev.src=s.photo;prev.classList.remove("hidden");}else{prev.classList.add("hidden");}let lprev=document.getElementById("logo-preview");if(s.logo){lprev.src=s.logo;lprev.classList.remove("hidden");}else{lprev.classList.add("hidden");}}
+function saveSettings(){
+let current=getSettings();
+let photo=current.photo;
+if(tempPhoto==="__REMOVE__") photo="";
+else if(tempPhoto) photo=tempPhoto;
+let logo=current.logo;
+if(tempLogo==="__REMOVE__") logo="";
+else if(tempLogo) logo=tempLogo;
+let s={headline:document.getElementById("s-headline").value,subtitle:document.getElementById("s-subtitle").value,subheadline:document.getElementById("s-subheadline").value,trainerName:document.getElementById("s-trainer-name").value,trainerRole:document.getElementById("s-trainer-role").value,whatsapp:document.getElementById("s-whatsapp").value,email:document.getElementById("s-email").value,intro:document.getElementById("s-intro").value,photo:photo,logo:logo};
+saveSettingsToLS(s);tempPhoto="";tempLogo="";renderSite();alert("✅ Paramètres + Photo enregistrés ! Votre photo est maintenant visible sur le site.");
+}
+function exportData(){let data=JSON.stringify({programs:getPrograms(),settings:getSettings()});document.getElementById("import-export").value=data;document.getElementById("import-export").select();document.execCommand("copy");alert("📤 Données copiées ! Gardez-les pour les importer ailleurs.");}
+function importData(){try{let d=JSON.parse(document.getElementById("import-export").value);if(d.programs)saveProgramsToLS(d.programs);if(d.settings)saveSettingsToLS(d.settings);renderSite();alert("✅ Données importées !");}catch(e){alert("❌ Données invalides");}}
+window.onclick=function(e){if(e.target.id==="adminModal") closeAdmin();}
+renderSite();
+</script>
+</body>
+</html>
